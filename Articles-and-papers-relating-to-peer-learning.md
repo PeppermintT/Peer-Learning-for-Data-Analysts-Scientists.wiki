@@ -1,6 +1,6 @@
 Articles and papers relating to peer learning that I read and learnt from in formulating thinking.
 
-## Helping Colleagues learn from each other (2018) Harvard Business Review
+## _Helping Colleagues learn from each other_ (2018) Harvard Business Review
 https://hbr.org/2018/11/how-to-help-your-employees-learn-from-each-other
 
 Key points:
@@ -20,5 +20,5 @@ Key points:
 
 * Encourage networking. It helps to set up online social networks around learning, organise networking events for people to discuss their area of expertise, and establish learning groups that meet regularly to discuss ideas. Some organisations build company-wide campaigns in an effort to get everyone involved.
 
-## Share to Know - Furthering peer to peer and collabarative learning methods
+## _Share to Know - Furthering peer to peer and collabarative learning methods_(2017) Young Foundation
 https://youngfoundation.org/wp-content/uploads/2017/02/Share-to-Know-summary-guide.pdf
